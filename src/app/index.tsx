@@ -1,6 +1,6 @@
 import { defaultStyles } from "@/styles/defaultStyles";
-import { Text, View, ScrollView } from "react-native";
 import { NavigationBar } from 'expo-navigation-bar';
+import { ScrollView, Text, View } from "react-native";
 // React Native styling
 /*
   // CSS
