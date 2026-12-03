@@ -7,7 +7,7 @@ import { BtnProps } from "../component-vars";
 
 // render the button
 // function must have a destructured parameters
-// do not use export default, export only
+// do not use export default, export only on custom components
 export const ColorButton = ({ label, color, textSize, onPress, style }: BtnProps) => {
     return (
         <Host matchContents style={style}>

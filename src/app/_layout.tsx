@@ -7,15 +7,16 @@ export default function RootLayout() {
       {/* name in Stack.Screen are our app filenames */}
       {/* index.tsx file */}
       <Stack.Screen 
-        name="index" 
+        name="dashboard" 
         options={{ 
-          title: "Home Page",
+          title: "Dashboard",
           // title text deco
           headerTitleStyle: {fontWeight: "bold", color: "#f00"},
           // title background deco
           headerStyle: {backgroundColor: "#ff0"}
         }}
       />
+      <Stack.Screen name="(tabs)" options={{headerShown: false}}/>
     </Stack>
   );
 }

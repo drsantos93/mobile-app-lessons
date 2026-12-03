@@ -18,9 +18,9 @@ export default function Page2() {
             <ColorButton 
             label="Go to subpage 1" 
             style={{marginTop: 20}} 
-            color="#f0f" 
+            color="#08f"
             textSize={20}
-            onPress={() => router.push("/sub-pages/sub-page-1")}
+            onPress={() => router.navigate("/sub-pages/sub-page-1")}
             />
         </View>
     )
