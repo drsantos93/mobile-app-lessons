@@ -16,6 +16,7 @@ export default function RootLayout() {
           headerStyle: {backgroundColor: "#ff0"}
         }}
       />
+      <Stack.Screen name="sub-pages/sub-page-2" options={{headerShown: false}}/>
       <Stack.Screen name="(tabs)" options={{headerShown: false}}/>
     </Stack>
   );
